@@ -38,7 +38,7 @@ Figure 5. File Menu >> Open MatchIndex
 
 Then, select the focus document: 
    
-[[images/Figure6.png]]
+[[images/Figure6.png]]   
 Figure 6. Focus Document Selection
 
 You should then be brought back to the main window with different data being displayed. 
