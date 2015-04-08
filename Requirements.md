@@ -1,6 +1,6 @@
 # Requirements
 
-**­Python 2.7**
+**­Python 2.7**  
 [https://www.python.org/downloads/](https://www.python.org/downloads/)    
 
 **­Pip**		
