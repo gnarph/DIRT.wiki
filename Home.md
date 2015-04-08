@@ -1,2 +1,4 @@
 [[images/DIRT_logo.png]]
-Welcome to the DIRT wiki!
+# DIRT Identification of Reused Text
+
+
