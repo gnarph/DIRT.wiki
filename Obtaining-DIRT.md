@@ -1,5 +1,3 @@
-# Obtaining DIRT
-
 DIRT is a free open source program that is available through Git. Following the example session below in ‘Git Bash’ to obtain DIRT
       
 Go to the directory (referred to as [directory]) you wish you hold DIRT:
