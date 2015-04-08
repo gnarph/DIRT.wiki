@@ -3,12 +3,12 @@
 **­Python 2.7**
 [https://www.python.org/downloads/](https://www.python.org/downloads/)    
 
-**­Pip **		
+**­Pip**		
 [https://pypi.python.org/pypi/pip](https://pypi.python.org/pypi/pip)   
    ­	
-**Cjson	**	
+**Cjson**  	
 [https://pypi.python.org/pypi/python-cjson ](https://pypi.python.org/pypi/python-cjson)   
 ­	
-**Git**		
+**Git**  		
 [http://git-scm.com/downloads ](http://git-scm.com/downloads)   
   
