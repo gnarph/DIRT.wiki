@@ -6,7 +6,6 @@
 * [Setup][setup]
 * [How-To Guide][howto]
 * [Features][feature]
-** hi
 
 [home]: https://github.com/gnarph/DIRT/wiki/Home
 [overview]: https://github.com/gnarph/DIRT/wiki/Overview
