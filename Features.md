@@ -8,7 +8,7 @@ The main window is split into three frames: focus document, match document and r
     
 ###1. Focus/Match view   
 
-[[images/Figure7]]
+[[images/Figure7.png]] 
 Figure 7. Focus/Match View    
 1.	**Title:** Display the title of the document. This is retrieved from the TEI form of the document so may not be accurate or exist.   
 2.	**Author:** Display the author of the document. This is retrieved from the TEI form of the document so may not be accurate or exist.   
