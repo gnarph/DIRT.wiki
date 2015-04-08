@@ -1,3 +1,4 @@
-[[images/DIRT_logo.png]] # DIRT Identification of Reused Text
+[[images/DIRT_logo.png]] 
+# DIRT Identification of Reused Text
 
 
