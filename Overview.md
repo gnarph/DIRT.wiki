@@ -7,8 +7,8 @@ A focus document is then selected. This is the document whose matches you wish t
 
 This sections tries to explain what goes on behind the scenes when matches are made.  
   
-	**Preprocess:** This process removes any spacing and punctuations from the raw text.
-	**Process:** Finds matches between documents with the given parameters.
-	**Post-process:** Punctuations and spacing are added back in to be displayed in the user interface.
-
+**Preprocess:** This process removes any spacing and punctuations from the raw text.  
+**Process:** Finds matches between documents with the given parameters.  
+**Post-process:** Punctuations and spacing are added back in to be displayed in the user interface.  
+ 
 
