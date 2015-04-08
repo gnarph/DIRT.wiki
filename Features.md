@@ -1,5 +1,3 @@
-##Features   
-
 The main window is split into three frames: focus document, match document and results. Below is a guide of what information each frame is showing and its features.    
     
 **a.	Focus document:** The document within the corpus of text, whose matches you wish to view   
